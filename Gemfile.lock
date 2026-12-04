@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    veda_credit (1.0.0)
+    veda_credit (1.0.1)
       activesupport
       httparty
       nokogiri
